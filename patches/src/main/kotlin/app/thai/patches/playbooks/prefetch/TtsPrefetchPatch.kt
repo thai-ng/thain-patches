@@ -55,7 +55,7 @@ val ttsPrefetchPatch = patch(
         PhraseQueueDepthFingerprint.let {
             val index = it.instructionMatches.first().index
             val register = it.method.getInstruction<OneRegisterInstruction>(index).registerA
-            it.method.replaceInstruction(index, "const/4 v$register, 0x8")
+            it.method.replaceInstruction(index, "const/16 v$register, 0x8")
         }
     }
 }
