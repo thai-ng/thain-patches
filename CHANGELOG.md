@@ -1,3 +1,9 @@
+## [1.0.0-dev.3](https://github.com/thai-ng/thain-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-31)
+
+### 🐛 Bug Fixes
+
+* Use const/16 for phrase queue depth of 8 ([180652e](https://github.com/thai-ng/thain-patches/commit/180652e33aae477422a6f0653683d94ee271716a))
+
 ## [1.0.0-dev.2](https://github.com/thai-ng/thain-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-31)
 
 ### ✨ New Features
