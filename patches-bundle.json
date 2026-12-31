@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-31T21:41:59",
-  "description": "## 1.0.0-dev.1 (2026-12-31)\n\n### ✨ New Features\n\n* Add Play Books MicroG support and third-party TTS patches ([b09be43](https://github.com/thai-ng/thain-patches/commit/b09be43d602bca04f46a56136eee517dc5cafaa9))\n\n### 🐛 Bug Fixes\n\n* Stub out template example patches pending deletion ([82c84de](https://github.com/thai-ng/thain-patches/commit/82c84dea997326b36d6572319e2fca87deafd1e6))",
-  "download_url": "https://github.com/thai-ng/thain-patches/releases/download/v1.0.0-dev.1/patches-1.0.0-dev.1.mpp",
+  "created_at": "2026-12-31T23:39:35",
+  "description": "## [1.0.0-dev.2](https://github.com/thai-ng/thain-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-31)\n\n### ✨ New Features\n\n* Add TTS prefetch patch for gapless Read Aloud ([791d5cb](https://github.com/thai-ng/thain-patches/commit/791d5cba7c5c11410372a5fe22069865cb766d76))",
+  "download_url": "https://github.com/thai-ng/thain-patches/releases/download/v1.0.0-dev.2/patches-1.0.0-dev.2.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.1"
+  "version": "1.0.0-dev.2"
 }
