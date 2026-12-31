@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-31T23:39:38",
-  "description": "## [1.1.0](https://github.com/thai-ng/thain-patches/compare/v1.0.0...v1.1.0) (2026-12-31)\n\n### ✨ New Features\n\n* Add TTS prefetch patch for gapless Read Aloud ([fa1f493](https://github.com/thai-ng/thain-patches/commit/fa1f493b24c41f222fdc7a949bed9ff0ec32312c))",
-  "download_url": "https://github.com/thai-ng/thain-patches/releases/download/v1.1.0/patches-1.1.0.mpp",
+  "created_at": "2026-12-31T23:47:19",
+  "description": "## [1.1.1](https://github.com/thai-ng/thain-patches/compare/v1.1.0...v1.1.1) (2026-12-31)\n\n### 🐛 Bug Fixes\n\n* Use const/16 for phrase queue depth of 8 ([78d1e97](https://github.com/thai-ng/thain-patches/commit/78d1e9787b356c4b182a00d0b3846f1c5717acd4))",
+  "download_url": "https://github.com/thai-ng/thain-patches/releases/download/v1.1.1/patches-1.1.1.mpp",
   "signature_download_url": "",
-  "version": "1.1.0"
+  "version": "1.1.1"
 }
