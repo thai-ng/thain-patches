@@ -14,6 +14,7 @@ or add `https://github.com/thai-ng/thain-patches` under
 |---|---|
 | MicroG support | Runs the app against [Morphe MicroG](https://github.com/MorpheApp/MicroG-RE) instead of Google Play services, keeping the original package name. |
 | Third-party TTS engines | Declares the `TTS_SERVICE` intent in the manifest queries so Read Aloud can see and use the preferred text-to-speech engine instead of always falling back to Google TTS. |
+| TTS prefetch | Broadcasts queued Read Aloud phrases to the [VieNeu TTS](https://github.com/thai-ng/thain-patches) engine as they are enqueued and deepens the phrase queue, so the engine can synthesize ahead of playback instead of pausing between phrases. |
 | Custom branding | Optional. Renames the app to "Play Books Morphe" in the launcher. |
 
 Tested with Play Books **2026.11.27.0** and Morphe MicroG 8.0.

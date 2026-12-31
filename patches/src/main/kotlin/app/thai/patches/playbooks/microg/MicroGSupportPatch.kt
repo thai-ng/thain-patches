@@ -13,6 +13,7 @@ import app.thai.patches.playbooks.shared.Constants.COMPATIBILITY_PLAY_BOOKS
 import app.thai.patches.playbooks.shared.Constants.GMS_VENDOR
 import app.thai.patches.playbooks.shared.Constants.PLAY_BOOKS_PACKAGE_NAME
 import app.thai.patches.playbooks.shared.Constants.PLAY_BOOKS_PACKAGE_SIGNATURE
+import app.thai.patches.playbooks.shared.extensionPatch
 
 private const val ACCOUNT_ACCESS_CLASS =
     "Lapp/thai/extension/playbooks/AccountAccess;"
@@ -44,7 +45,7 @@ val microGSupportPatch = patch(
     compatibleWith(COMPATIBILITY_PLAY_BOOKS)
 
     // Extension with the account-access check and account picker activity.
-    extendWith("extensions/extension.mpe")
+    dependsOn(extensionPatch)
 
     availability { installer, _ ->
         if (installer == InstallerType.MOUNT) PatchAvailability.UNAVAILABLE

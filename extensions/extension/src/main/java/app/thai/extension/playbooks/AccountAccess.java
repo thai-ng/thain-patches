@@ -49,6 +49,7 @@ public final class AccountAccess {
 
     /** Called from the home activity onCreate by the patch. */
     public static synchronized void ensure(final Activity activity) {
+        PrefetchHook.init(activity);
         if (triggered || ready(activity)) {
             return;
         }
