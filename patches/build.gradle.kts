@@ -10,15 +10,15 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "app.thai"
 
 patches {
     // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
+        name = "Thain Patches"
+        description = "Patches for Google Play Books: MicroG support and third-party TTS engines"
+        source = "git@github.com:thai-ng/thain-patches.git"
+        author = "thai-ng"
         contact = "na"
         website = "na"
         license = "GPLv3"
