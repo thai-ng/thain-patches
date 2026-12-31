@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/thai-ng/thain-patches/compare/v1.0.0...v1.1.0) (2026-12-31)
+
+### ✨ New Features
+
+* Add TTS prefetch patch for gapless Read Aloud ([fa1f493](https://github.com/thai-ng/thain-patches/commit/fa1f493b24c41f222fdc7a949bed9ff0ec32312c))
+
 ## 1.0.0 (2026-12-31)
 
 ### ✨ New Features
