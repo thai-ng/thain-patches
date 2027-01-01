@@ -20,9 +20,27 @@ public final class PrefetchHook {
         appContext = context.getApplicationContext();
     }
 
+    private static Context context() {
+        Context context = appContext;
+        if (context != null) {
+            return context;
+        }
+        try {
+            Object application = Class.forName("android.app.ActivityThread")
+                    .getMethod("currentApplication")
+                    .invoke(null);
+            if (application instanceof Context) {
+                appContext = ((Context) application).getApplicationContext();
+                return appContext;
+            }
+        } catch (Throwable ignored) {
+        }
+        return null;
+    }
+
     /** Called from the speech synthesizer as each phrase is enqueued. */
     public static void onPhrase(String text) {
-        Context context = appContext;
+        Context context = context();
         if (context == null || text == null || text.isEmpty()) {
             return;
         }
