@@ -41,15 +41,25 @@ public final class PrefetchHook {
     /** Called from the speech synthesizer as each phrase is enqueued. */
     public static void onPhrase(String text) {
         Context context = context();
-        if (context == null || text == null || text.isEmpty()) {
+        if (text == null || text.isEmpty()) {
             return;
         }
-        Intent intent = new Intent("app.vieneu.tts.PREFETCH");
-        intent.setPackage("app.vieneu.tts");
-        intent.putExtra("text", text);
+        if (context == null) {
+            android.util.Log.w("BooksPrefetch", "no context for phrase chars=" + text.length());
+            return;
+        }
         try {
+            Intent intent = new Intent("app.vieneu.tts.PREFETCH");
+            intent.setPackage("app.vieneu.tts");
+            intent.putExtra("text", text);
             context.sendBroadcast(intent);
-        } catch (Throwable ignored) {
+            Intent telemetry = new Intent("app.vieneu.tts.TELEMETRY");
+            telemetry.setPackage("app.vieneu.tts");
+            telemetry.putExtra("name", "books-phrase-enqueued");
+            telemetry.putExtra("chars", text.length());
+            context.sendBroadcast(telemetry);
+        } catch (Throwable error) {
+            android.util.Log.w("BooksPrefetch", "broadcast failed", error);
         }
     }
 }
