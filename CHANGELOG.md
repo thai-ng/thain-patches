@@ -1,3 +1,10 @@
+## [1.0.0-dev.4](https://github.com/thai-ng/thain-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2027-01-01)
+
+### 🐛 Bug Fixes
+
+* Forward phrase telemetry through VieNeu ([4c15f24](https://github.com/thai-ng/thain-patches/commit/4c15f24547dc01e0c391cf7906e4fd84dfe6de1f))
+* Resolve application context in prefetch hook without home activity ([8efdd42](https://github.com/thai-ng/thain-patches/commit/8efdd4252d6720ef39e81ec0a9ccf62acaed4e3c))
+
 ## [1.0.0-dev.3](https://github.com/thai-ng/thain-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-31)
 
 ### 🐛 Bug Fixes
