@@ -1,3 +1,9 @@
+## [1.0.0-dev.5](https://github.com/thai-ng/thain-patches/compare/v1.0.0-dev.4...v1.0.0-dev.5) (2027-01-01)
+
+### 🐛 Bug Fixes
+
+* Keep phrase queue const/4 at 7 to avoid verifier branch shift ([fd70049](https://github.com/thai-ng/thain-patches/commit/fd70049d1ae8aa794614813f2c3a5c370fbb2137))
+
 ## [1.0.0-dev.4](https://github.com/thai-ng/thain-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2027-01-01)
 
 ### 🐛 Bug Fixes
